@@ -1,0 +1,11 @@
+Syncs OPNsense DHCP and host names to a TP-Link Omada controller via the
+Omada Open API, so wired/wireless clients show up with proper names in the
+Omada UI even when OPNsense (not an Omada gateway) runs DHCP. Also adds an
+Omada overview widget to the dashboard.
+
+Plugin Changelog
+================
+
+1.0
+
+* Initial release

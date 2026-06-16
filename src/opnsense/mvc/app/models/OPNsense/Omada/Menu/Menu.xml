@@ -1,0 +1,5 @@
+<menu>
+    <Services>
+        <Omada VisibleName="Omada" cssClass="fa fa-wifi" url="/ui/omada"/>
+    </Services>
+</menu>

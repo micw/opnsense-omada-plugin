@@ -1,0 +1,53 @@
+<model>
+    <mount>//OPNsense/Omada</mount>
+    <description>Omada controller integration settings</description>
+    <items>
+        <general>
+            <enabled type="BooleanField">
+                <Default>0</Default>
+                <Required>Y</Required>
+            </enabled>
+            <controller_url type="TextField">
+                <Required>N</Required>
+                <Mask>/^(https?:\/\/[^\s]+)?$/i</Mask>
+                <ValidationMessage>Please enter a base URL like https://192.168.1.1:8043</ValidationMessage>
+            </controller_url>
+            <verify_tls type="BooleanField">
+                <Default>0</Default>
+                <Required>Y</Required>
+            </verify_tls>
+            <omadac_id type="TextField">
+                <Required>N</Required>
+            </omadac_id>
+            <client_id type="TextField">
+                <Required>N</Required>
+            </client_id>
+            <client_secret type="TextField">
+                <Required>N</Required>
+            </client_secret>
+            <site_id type="TextField">
+                <Required>N</Required>
+            </site_id>
+            <site_name type="TextField">
+                <Required>N</Required>
+            </site_name>
+            <sync_hostnames type="BooleanField">
+                <Default>0</Default>
+                <Required>Y</Required>
+            </sync_hostnames>
+            <interval type="OptionField">
+                <Default>m15</Default>
+                <Required>Y</Required>
+                <OptionValues>
+                    <off>Disabled (manual only)</off>
+                    <m5>Every 5 minutes</m5>
+                    <m15>Every 15 minutes</m15>
+                    <m30>Every 30 minutes</m30>
+                    <h1>Hourly</h1>
+                    <h6>Every 6 hours</h6>
+                    <d1>Daily</d1>
+                </OptionValues>
+            </interval>
+        </general>
+    </items>
+</model>

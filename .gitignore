@@ -1,0 +1,7 @@
+# build artifacts / dev helpers (not part of the plugin)
+/build/
+*.tgz
+__pycache__/
+*.pyc
+uninstall_manifest.txt
+uninstall_remote.sh

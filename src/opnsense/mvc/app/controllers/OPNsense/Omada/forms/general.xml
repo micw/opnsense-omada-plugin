@@ -1,0 +1,60 @@
+<form>
+    <field>
+        <id>omada.general.enabled</id>
+        <label>Enabled</label>
+        <type>checkbox</type>
+        <help>Enable the Omada integration.</help>
+    </field>
+    <field>
+        <id>omada.general.controller_url</id>
+        <label>Controller base URL</label>
+        <type>text</type>
+        <help>e.g. https://192.168.1.1:8043 (no trailing path), or just the IP and press Test.</help>
+    </field>
+    <field>
+        <id>omada.general.verify_tls</id>
+        <label>Verify TLS certificate</label>
+        <type>checkbox</type>
+        <help>Disable for controllers using a self-signed certificate.</help>
+    </field>
+    <field>
+        <id>omada.general.omadac_id</id>
+        <label>Controller ID (omadacId)</label>
+        <type>text</type>
+        <help>Filled automatically by Test.</help>
+    </field>
+    <field>
+        <id>omada.general.client_id</id>
+        <label>Open API Client ID</label>
+        <type>text</type>
+        <help>From Settings &gt; Platform Integration &gt; Open API &gt; Add New App (Client mode).</help>
+    </field>
+    <field>
+        <id>omada.general.client_secret</id>
+        <label>Open API Client Secret</label>
+        <type>password</type>
+    </field>
+    <field>
+        <id>omada.general.site_id</id>
+        <label>Site ID</label>
+        <type>text</type>
+        <help>Filled automatically when you click a site below.</help>
+    </field>
+    <field>
+        <id>omada.general.site_name</id>
+        <label>Site name</label>
+        <type>text</type>
+    </field>
+    <field>
+        <id>omada.general.sync_hostnames</id>
+        <label>Sync hostnames</label>
+        <type>checkbox</type>
+        <help>Push DHCP/host names to the controller as client names.</help>
+    </field>
+    <field>
+        <id>omada.general.interval</id>
+        <label>Sync interval</label>
+        <type>dropdown</type>
+        <help>How often the scheduled sync runs. A cron job is created/updated automatically.</help>
+    </field>
+</form>

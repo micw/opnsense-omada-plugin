@@ -1,0 +1,9 @@
+<acl>
+    <page-services-omada>
+        <name>Services: Omada</name>
+        <patterns>
+            <pattern>ui/omada/*</pattern>
+            <pattern>api/omada/*</pattern>
+        </patterns>
+    </page-services-omada>
+</acl>

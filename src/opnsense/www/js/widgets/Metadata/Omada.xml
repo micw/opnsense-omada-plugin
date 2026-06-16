@@ -1,0 +1,17 @@
+<metadata>
+    <omadaoverview>
+        <filename>OmadaOverview.js</filename>
+        <link>/ui/omada</link>
+        <endpoints>
+            <endpoint>/api/omada/service/overview</endpoint>
+        </endpoints>
+        <translations>
+            <title>Omada Overview</title>
+            <aps>Access Points</aps>
+            <switches>Switches</switches>
+            <gateways>Gateways</gateways>
+            <clients>Clients</clients>
+            <unavailable>Omada unavailable — check settings</unavailable>
+        </translations>
+    </omadaoverview>
+</metadata>
